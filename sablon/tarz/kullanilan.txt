@@ -59,3 +59,4 @@
 
 2026-11-25 haftalik: yeni temalar polisiye, bilimkurgu, gezi. Slider/Reels 27 Kas-3 Ara: 27 polisiye/fantastik, 28 gezi/roman, 29 bilimkurgu/cocuk, 30 siir/polisiye, 1 cocuk/gezi, 2 roman/bilimkurgu, 3 ani/ogretmen. LinkedIn 30 gezi-ani, 2 cocuk.
 2026-11-27 e-kitap: ekitap.py set B -> 28 Kas 20:00, set A -> 1 Ara 20:00 (ek paylasim, 13:30/17:00 aynen). Haftalik planda Sali+Cuma 20:00 e-kitap kaydirmali (her seferinde yeni tasarim).
+2026-11-30 TikTok acildi (Metricool'a bagli). Her gun 19:00 TikTok videosu: reels videosu + gomulu kendi muzigimiz (2026-12/tiktok/tt-*.mp4), commercialContentOwnBrand=true, isAigc=false. 30 Kas roman, 1 Ara cocuk, 2 Ara polisiye, 3 Ara gezi planlandi. Haftalik planda TikTok da eklenecek.
