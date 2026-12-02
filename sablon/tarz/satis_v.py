@@ -1,10 +1,11 @@
 """Satış akışının temalı varyasyonları (4 kart, 1080x1350). Aynı 4 adım, farklı örnek metin ve kapaklar.
-Kullanım: python3 satis_v.py [tema ...]   (çıktı: 2026-11/tarz/sv-<tema>-1..4.jpg)
+Kullanım: python3 satis_v.py [tema ...]   (çıktı: <AY, varsayılan 2026-12>/tarz/sv-<tema>-1..4.jpg)
 Reels: python3 reel.py sv-<tema>-reel sv-<tema>-1 sv-<tema>-2 sv-<tema>-3 sv-<tema>-4"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tarz import doc, cover_html, C
-from satis import head, foot, manuscript, R, OUT
+from satis import head, foot, manuscript, R, ROOT
+OUT = os.path.join(ROOT, os.environ.get("AY", "2026-12"), "tarz"); os.makedirs(OUT, exist_ok=True)
 from playwright.sync_api import sync_playwright
 
 # tema: (adım1 açıklama, el yazması 1, el yazması 2, adım2 kapakları(3), adım3 ızgara(6), seçilen, adım4 kapağı)
@@ -27,6 +28,12 @@ V = {
                 ["neon-bilimkurgu", "uzay-akademisi", "distopya"], ["neon-bilimkurgu", "uzay-akademisi", "distopya", "robot-atolyesi", "piksel-dunyasi", "gokyuzu-manzaralari"], "neon-bilimkurgu", "neon-bilimkurgu"),
  "gezi": ("Gezdiğin yerler, notların,<br>yol hikâyelerin.", "Yol Defterim", "Kapadokya",
           ["seyahat-suluboya", "yol-hikayesi", "vintage-afis"], ["seyahat-suluboya", "yol-hikayesi", "vintage-afis", "botanik-atlas", "kentsel-eskiz", "gokyuzu-manzaralari"], "seyahat-suluboya", "seyahat-suluboya"),
+ "hayvan": ("Hayvan dostların, orman masalın,<br>küçük kahramanların.", "Ormanın Sesi", "Tilki ile Kirpi",
+            ["sevimli-hayvanlar", "kece-masal", "doga-gozlemcisi"], ["sevimli-hayvanlar", "kece-masal", "doga-gozlemcisi", "gizemli-orman", "suluboya-masal", "iskandinav-masali"], "sevimli-hayvanlar", "sevimli-hayvanlar"),
+ "tarih": ("Araştırdığın dönem,<br>tarihî romanın, kahramanların.", "Tarihî Romanım", "1453 Baharı",
+           ["minyatur", "tarihte-yolculuk", "klasik-gravur"], ["minyatur", "tarihte-yolculuk", "klasik-gravur", "yagli-boya", "vintage-afis", "karakalem"], "minyatur", "minyatur"),
+ "sirket": ("Şirketinizin hikâyesi,<br>kuruluş yılları, ekibiniz.", "Kuruluş Hikâyemiz", "İlk 25 Yıl",
+            ["dergi-illustrasyonu", "bauhaus", "vintage-afis"], ["dergi-illustrasyonu", "bauhaus", "vintage-afis", "minimal-poster", "modern-soyut", "tipografik"], "dergi-illustrasyonu", "dergi-illustrasyonu"),
 }
 
 

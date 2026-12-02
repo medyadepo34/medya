@@ -1,13 +1,13 @@
 """Karusel kartlarından 9:16 Reels videosu üretir: her kart krem zeminde, hafif yakınlaşma, yumuşak geçiş.
 Son kart her zaman "Takip et" çağrısıdır.
-Kullanım: python3 reel.py <çıktı_adı> <kart1> <kart2> ...   (kartlar 2026-11/tarz/ altındaki jpg adları, uzantısız)"""
+Kullanım: python3 reel.py <çıktı_adı> <kart1> <kart2> ...   (kartlar <AY>/tarz/ altındaki jpg adları, uzantısız)"""
 import os, sys, subprocess, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tarz import A
 from playwright.sync_api import sync_playwright
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
-SRC = os.path.join(ROOT, "2026-11/tarz")
-OUT = os.path.join(ROOT, "2026-11/reels"); os.makedirs(OUT, exist_ok=True)
+SRC = os.path.join(ROOT, os.environ.get("AY", "2026-12"), "tarz")
+OUT = os.path.join(ROOT, os.environ.get("AY", "2026-12"), "reels"); os.makedirs(OUT, exist_ok=True)
 PER, FADE = 2.6, 0.45
 def frame(img):
     return f"""<html><body style='margin:0;width:1080px;height:1920px;background:#F4EEE3;position:relative;overflow:hidden;font-family:"Liberation Serif",serif'>
