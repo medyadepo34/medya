@@ -34,6 +34,10 @@ V = {
            ["minyatur", "tarihte-yolculuk", "klasik-gravur"], ["minyatur", "tarihte-yolculuk", "klasik-gravur", "yagli-boya", "vintage-afis", "karakalem"], "minyatur", "minyatur"),
  "sirket": ("Şirketinizin hikâyesi,<br>kuruluş yılları, ekibiniz.", "Kuruluş Hikâyemiz", "İlk 25 Yıl",
             ["dergi-illustrasyonu", "bauhaus", "vintage-afis"], ["dergi-illustrasyonu", "bauhaus", "vintage-afis", "minimal-poster", "modern-soyut", "tipografik"], "dergi-illustrasyonu", "dergi-illustrasyonu"),
+ "genc": ("Okul, arkadaşlık, ilk aşk…<br>gençlik romanın.", "Gençlik Romanım", "Son Sınıf",
+          ["lofi-gece", "manga-esintisi", "gercekustu-genc"], ["lofi-gece", "manga-esintisi", "gercekustu-genc", "manga-dram", "sokak-sanati", "dijital-boya"], "lofi-gece", "lofi-gece"),
+ "uyku": ("Her gece anlattığın<br>uyku masalı.", "Uyku Masalım", "Ay Dede Uyudu",
+          ["uyku-vakti", "pastel-boya-ruyasi", "gokyuzu-manzaralari"], ["uyku-vakti", "pastel-boya-ruyasi", "gokyuzu-manzaralari", "kece-masal", "suluboya-masal", "noktali-desen"], "uyku-vakti", "uyku-vakti"),
 }
 
 
