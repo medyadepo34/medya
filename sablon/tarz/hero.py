@@ -23,6 +23,8 @@ H = {
  "sirket": ("Şirketinizin hikâyesi", "kitap olsun."),
  "genc": ("Gençlik romanın", "raflarda."),
  "uyku": ("Bu gece masalı", "kitabından oku."),
+ "hediye": ("Bu yılbaşı", "hediyen bir kitap olsun."),
+ "mizah": ("Güldüren hikâyelerin", "kitap olsun."),
 }
 
 

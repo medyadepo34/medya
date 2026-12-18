@@ -38,6 +38,10 @@ V = {
           ["lofi-gece", "manga-esintisi", "gercekustu-genc"], ["lofi-gece", "manga-esintisi", "gercekustu-genc", "manga-dram", "sokak-sanati", "dijital-boya"], "lofi-gece", "lofi-gece"),
  "uyku": ("Her gece anlattığın<br>uyku masalı.", "Uyku Masalım", "Ay Dede Uyudu",
           ["uyku-vakti", "pastel-boya-ruyasi", "gokyuzu-manzaralari"], ["uyku-vakti", "pastel-boya-ruyasi", "gokyuzu-manzaralari", "kece-masal", "suluboya-masal", "noktali-desen"], "uyku-vakti", "uyku-vakti"),
+ "hediye": ("Bu yılbaşı hediyen hazır değil mi?<br>Onun hikâyesi kitap olsun.", "Annem İçin", "Bizim Hikâyemiz",
+            ["iskandinav-masali", "klasik-masal", "sicak-guaj"], ["iskandinav-masali", "klasik-masal", "sicak-guaj", "kagit-kolaj", "pastel-boya-ruyasi", "dunya-masallari"], "iskandinav-masali", "iskandinav-masali"),
+ "mizah": ("Güldüren hikâyelerin,<br>karikatürlerin, esprilerin.", "Komik Hikâyeler", "Bir Garip Pazartesi",
+           ["mizah-karikatur", "kara-mizah", "retro-cizgi-roman"], ["mizah-karikatur", "kara-mizah", "retro-cizgi-roman", "fanzin", "animasyon-filmi", "macera-cizgi-roman"], "mizah-karikatur", "mizah-karikatur"),
 }
 
 
