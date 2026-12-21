@@ -38,9 +38,9 @@ def html(s,W,H):
 <svg style='position:absolute;left:0;top:{hill}px' width={W} height={H-hill}><path d='M0 46C190 -14 380 4 560 26S900 60 {W} 10V{H-hill}H0z' fill='#fbf5e9'/>{alt}</svg>
 <div class=ic>{ic}</div><div class=sat><p>Kitabın bu sitelerde satışa çıksın</p><div>{''.join(f'<b>{x}</b>' for x in ('idefix','Amazon','Trendyol','Hepsiburada','n11'))}</div></div>{'<div class=son>Mesaj at, konuşalım.</div>' if tall else ''}</body></html>"""
 T=f"{D}/out"; os.makedirs(T,exist_ok=True); FPS,SN=30,13
-def video(b,n,s):
-    pg=b.new_page(viewport={"width":1080,"height":1920}); f=f"{T}/tek.html"; open(f,"w").write(html(s,1080,1920)); pg.goto("file://"+f); pg.wait_for_timeout(600)
-    o=f"{T}/tek-{n}.mp4"
+def video(b,n,s,H=1920):
+    pg=b.new_page(viewport={"width":1080,"height":H}); f=f"{T}/tek.html"; open(f,"w").write(html(s,1080,H)); pg.goto("file://"+f); pg.wait_for_timeout(600)
+    o=f"{T}/tek-{n}{'' if H>1500 else '-45'}.mp4"
     q=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","image2pipe","-c:v","mjpeg","-framerate",str(FPS),"-i","-","-vf","scale=out_range=tv,format=yuv420p","-c:v","libx264","-preset","veryfast","-crf","18",T+"/tmp.mp4"],stdin=subprocess.PIPE)
     for i in range(FPS*SN):
         pg.evaluate("t=>document.getAnimations().forEach(a=>{a.pause();a.currentTime=t})",i*1000/FPS); q.stdin.write(pg.screenshot(type="jpeg",quality=92))
@@ -49,7 +49,9 @@ if __name__=="__main__":
     with sync_playwright() as p:
         b=p.chromium.launch()
         for n,s in S.items():
-            if len(sys.argv)>1: video(b,n,s); continue
+            if len(sys.argv)>1:
+                if n in sys.argv[2:]: video(b,n,s,1350 if sys.argv[1]=="video45" else 1920)
+                continue
             for t,(W,H) in {"916":(1080,1920),"45":(1080,1350)}.items():
                 pg=b.new_page(viewport={"width":W,"height":H}); f=f"{T}/tek.html"; open(f,"w").write(html(s,W,H)); pg.goto("file://"+f); pg.wait_for_timeout(500)
                 pg.evaluate("document.getAnimations().forEach(a=>{a.pause();a.currentTime=0})")
