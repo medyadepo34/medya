@@ -7,7 +7,7 @@ F="".join(f"@font-face{{font-family:{n};src:url('{A}/baloo-{w}.woff2')}}@font-fa
 IC={"Editörlük":"<path d='M10 54l4-16L42 10l12 12-28 28zM36 16l12 12'/>","Çizim ve kapak":"<path d='M32 8C17 8 7 18 7 31s10 25 22 25c6 0 4-6 3-9-1-5 3-7 8-7h7c7 0 10-5 10-11C57 17 46 8 32 8z'/><circle cx=20 cy=28 r=3 /><circle cx=30 cy=19 r=3 /><circle cx=43 cy=23 r=3 />","Dizgi":"<path d='M32 16C24 10 14 10 6 12v38c8-2 18-2 26 4 8-6 18-6 26-4V12c-8-2-18-2-26 4zM32 16v38'/>","Baskı":"<path d='M18 24V8h28v16M18 46H8V24h48v22H46M18 38h28v18H18z'/>"}
 S={
 "gece":dict(g=('#0b1b3c','#16446c'),img="uyku-vakti",sky="linear-gradient(#0b1b3c,#122a55 60%,#1a3059)",cut=280,head=318,yer=735,sc=1.3,x=.44,alt='#16264a',c1="#ffe9a8",c2="#ffffff",band="#f7c948",bt="#16264a",a="Çocuğuna anlattığın",b="masal",c="kitap olsun!",stars=1,shadow="0 6px 26px rgba(0,0,0,.45)",stroke=""),
-"gunduz":dict(g=('#5b9bd8','#c0dbe6'),img="suluboya-masal",sky="linear-gradient(#5b9bd8,#8fbfe8 55%,#a9cdea)",cut=268,head=280,yer=785,sc=1.2,x=.53,alt='#b5121b',c1="#ffffff",c2="#b5121b",band="#ffd23f",bt="#23314f",a="Hayalindeki",b="masal",c="kitap olsun!",stars=0,shadow="none",stroke="-webkit-text-stroke:18px #fff;paint-order:stroke fill;"),
+"gunduz":dict(g=('#5b9bd8','#c0dbe6'),img="suluboya-masal",sky="linear-gradient(#5b9bd8,#8fbfe8 55%,#a9cdea)",cut=268,head=280,yer=735,sc=1.2,x=.53,alt='#b5121b',c1="#ffffff",c2="#b5121b",band="#ffd23f",bt="#23314f",a="Hayalindeki",b="masal",c="kitap olsun!",stars=0,shadow="none",stroke="-webkit-text-stroke:18px #fff;paint-order:stroke fill;"),
 }
 def html(s,W,H):
     tall=H>1500; sc=s['sc'] if tall else max(1.2,W/900); w=900*sc
