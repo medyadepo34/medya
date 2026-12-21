@@ -36,7 +36,7 @@ def html(s,W,H):
 <div style='font-size:{84 if tall else 60}px;color:{s['c2'] if s['stars'] else '#23314f'}'>{s['a']}</div><div style='font-size:{z[1]}px;line-height:.86;color:{s['c1'] if s['stars'] else s['c2']}'>{s['b']}</div>
 <div style='display:inline-block;margin-top:{14 if tall else 6}px;font-size:{z[2]}px;-webkit-text-stroke:0;text-shadow:none;background:{s['band']};color:{s['bt']};padding:14px 46px 4px;border-radius:26px;transform:rotate(-2deg)'>{s['c']}</div></div>
 <svg style='position:absolute;left:0;top:{hill}px' width={W} height={H-hill}><path d='M0 46C190 -14 380 4 560 26S900 60 {W} 10V{H-hill}H0z' fill='#fbf5e9'/>{alt}</svg>
-<div class=ic>{ic}</div><div class=sat><p>Kitabın bu sitelerde satışa çıksın</p><div>{''.join(f'<b>{x}</b>' for x in ('idefix','Amazon','Trendyol','Hepsiburada','n11'))}</div></div>{'<div class=son>Mesaj at, konuşalım.</div>' if tall else ''}</body></html>"""
+<div class=ic>{ic}</div><div class=sat><p>Kitabın bu sitelerde satışa çıksın</p><div>{''.join(f'<b>{x}</b>' for x in ('idefix','Amazon','Trendyol','Hepsiburada','n11'))}</div></div></body></html>"""
 T=f"{D}/out"; os.makedirs(T,exist_ok=True); FPS,SN=30,13
 def video(b,n,s,H=1920,W=1080):
     pg=b.new_page(viewport={"width":W,"height":H},device_scale_factor=1080/W); f=f"{T}/tek.html"; open(f,"w").write(html(s,W,H)); pg.goto("file://"+f); pg.wait_for_timeout(600)
