@@ -25,6 +25,8 @@ H = {
  "uyku": ("Bu gece masalı", "kitabından oku."),
  "hediye": ("Bu yılbaşı", "hediyen bir kitap olsun."),
  "mizah": ("Güldüren hikâyelerin", "kitap olsun."),
+ "yeniyil": ("2027'de", "kitabın çıksın."),
+ "emekli": ("Meslek anıların", "kitap olsun."),
 }
 
 

@@ -33,7 +33,7 @@ V = {
  "tarih": ("Araştırdığın dönem,<br>tarihî romanın, kahramanların.", "Tarihî Romanım", "1453 Baharı",
            ["minyatur", "tarihte-yolculuk", "klasik-gravur"], ["minyatur", "tarihte-yolculuk", "klasik-gravur", "yagli-boya", "vintage-afis", "karakalem"], "minyatur", "minyatur"),
  "sirket": ("Şirketinizin hikâyesi,<br>kuruluş yılları, ekibiniz.", "Kuruluş Hikâyemiz", "İlk 25 Yıl",
-            ["dergi-illustrasyonu", "bauhaus", "vintage-afis"], ["dergi-illustrasyonu", "bauhaus", "vintage-afis", "minimal-poster", "modern-soyut", "tipografik"], "dergi-illustrasyonu", "dergi-illustrasyonu"),
+            ["bauhaus", "tipografik", "vintage-afis"], ["bauhaus", "tipografik", "vintage-afis", "minimal-poster", "edebi-minimal", "klasik-gravur"], "bauhaus", "bauhaus"),
  "genc": ("Okul, arkadaşlık, ilk aşk…<br>gençlik romanın.", "Gençlik Romanım", "Son Sınıf",
           ["lofi-gece", "manga-esintisi", "gercekustu-genc"], ["lofi-gece", "manga-esintisi", "gercekustu-genc", "manga-dram", "sokak-sanati", "dijital-boya"], "lofi-gece", "lofi-gece"),
  "uyku": ("Her gece anlattığın<br>uyku masalı.", "Uyku Masalım", "Ay Dede Uyudu",
@@ -42,6 +42,10 @@ V = {
             ["iskandinav-masali", "klasik-masal", "sicak-guaj"], ["iskandinav-masali", "klasik-masal", "sicak-guaj", "kagit-kolaj", "pastel-boya-ruyasi", "dunya-masallari"], "iskandinav-masali", "iskandinav-masali"),
  "mizah": ("Güldüren hikâyelerin,<br>karikatürlerin, esprilerin.", "Komik Hikâyeler", "Bir Garip Pazartesi",
            ["mizah-karikatur", "kara-mizah", "retro-cizgi-roman"], ["mizah-karikatur", "kara-mizah", "retro-cizgi-roman", "fanzin", "animasyon-filmi", "macera-cizgi-roman"], "mizah-karikatur", "mizah-karikatur"),
+ "yeniyil": ("2027 hedefin belli:<br>yarım kalan kitabın bitsin.", "2027 Hedefim", "İlk Kitabım",
+             ["gokyuzu-manzaralari", "minimal-poster", "gercekustu-ruya"], ["gokyuzu-manzaralari", "minimal-poster", "gercekustu-ruya", "empresyonist", "modern-soyut", "kentsel-eskiz"], "gokyuzu-manzaralari", "gokyuzu-manzaralari"),
+ "emekli": ("Mesleğin, ustalığın,<br>çalışma hayatının anıları.", "Meslek Anılarım", "Kırk Yıllık Usta",
+            ["linol-edebi", "klasik-gravur", "karakalem"], ["linol-edebi", "klasik-gravur", "karakalem", "yagli-boya", "vintage-afis", "kolaj-sanati"], "linol-edebi", "linol-edebi"),
 }
 
 
